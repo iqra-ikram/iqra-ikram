@@ -1,133 +1,141 @@
+<!-- HERO HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Iqra%20Ikram&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20AI%20Learner%20%7C%20Next.js%20Developer&descAlignY=60" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:302b63&height=220&section=header&text=Iqra%20Ikram&fontSize=48&fontColor=ffffff&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Frontend+Developer;Next.js+Specialist;AI+%26+Python+Learner;Building+Modern+Web+Experiences;Passionate+About+Clean+UI%2FUX" />
+</div>
+
+<div align="center">
+
+### Frontend Engineer • Next.js Specialist • AI Builder
 
 </div>
 
 ---
 
-# 👩‍💻 About Me
+# SYSTEM STATUS
 
-```javascript
-const iqra = {
-    location: "Pakistan 🇵🇰",
-    role: "Frontend Developer",
-    learning: ["Python", "Agentic AI", "Advanced Next.js"],
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-    currentlyBuilding: "Modern AI Powered Web Apps",
-    funFact: "Turning ideas into beautiful digital experiences ✨"
-}
+```txt
+ROLE: Frontend Developer
+FOCUS: Scalable Web Applications
+CURRENT STACK: Next.js + TypeScript + Tailwind
+LEARNING: Agentic AI Systems
+STATUS: Building production-ready apps 🚀
 ```
 
 ---
 
-# ⚡ Tech Arsenal
+# OVERVIEW
+
+```javascript
+const developer = {
+  name: "Iqra Ikram",
+  location: "Pakistan 🇵🇰",
+  role: "Frontend Engineer",
+  specialization: ["Next.js", "UI Engineering", "AI Integrations"],
+  currentMission: "Building intelligent web systems",
+  mindset: "Clean code > clever code"
+};
+```
+
+---
+
+# TECH STACK (PRODUCTION LEVEL)
+
+### Frontend
+Next.js • React • TypeScript • Tailwind CSS
+
+### Backend
+Node.js • APIs • REST • Basic Python
+
+### Tools
+Git • GitHub • Vercel • Figma • VS Code
+
+---
+
+# ARCHITECTURE THINKING
+
+- Component-based UI design
+- Scalable folder structure
+- Reusable design systems
+- Performance-first approach
+- SEO optimized Next.js apps
+
+---
+
+# GITHUB METRICS DASHBOARD
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,tailwind,python,react,nodejs,git,github,vscode,figma" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-# 📊 Development Analytics
+# CODE CONTRIBUTION FLOW
+
+```txt
+IDEA → DESIGN → COMPONENTS → API → TEST → DEPLOY
+```
+
+---
+
+# CURRENT ENGINEERING FOCUS
+
+### ⚡ Frontend Engineering
+- Advanced Next.js routing
+- UI system architecture
+- Server components understanding
+
+### 🤖 AI Integration
+- Python fundamentals
+- Agentic AI concepts
+- Automation workflows
+
+---
+
+# LIVE ACTIVITY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-# 🔥 Contribution Streak
+# OPEN SOURCE CONTRIBUTION STYLE
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" />
-
-</div>
-
----
-
-# 🧠 Current Focus
-
-<table>
-<tr>
-<td width="50%">
-
-### 🚀 Frontend Engineering
-- Advanced Next.js
-- Responsive UI/UX
-- Tailwind Animations
-- Modern Web Architecture
-
-</td>
-
-<td width="50%">
-
-### 🤖 AI Journey
-- Python Programming
-- Agentic AI
-- AI Integrations
-- Automation Projects
-
-</td>
-</tr>
-</table>
+- Clean commits
+- Feature-based branches
+- Reusable components
+- Minimalistic UI systems
 
 ---
 
-# 🏆 GitHub Achievements
+# CONNECT
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" />
-
-</div>
+- LinkedIn: YOUR_LINKEDIN  
+- Portfolio: YOUR_PORTFOLIO  
+- Email: contact@codecrafting.com  
 
 ---
 
-# 🌐 Connect With Me
+# TERMINAL SIGNATURE
 
-<div align="center">
-
-<a href="YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="YOUR_PORTFOLIO">
-<img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="mailto:contact@codecrafting.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
+```bash
+> echo "Keep building. Keep shipping."
+> status: always-learning
+```
 
 ---
 
-# 🐍 Contribution Snake
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" alt="snake animation" />
-
-</div>
-
----
-
-# 💻 Developer Quote
-
-<div align="center">
-
-> “Code is not just syntax — it's creativity, logic, and imagination combined.”
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue" />
 
 </div>
 
@@ -135,14 +143,6 @@ const iqra = {
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
-
-</div>
-
----
-
-<div align="center">
-
-### ✨ Building Future With Code & AI ✨
+### BUILDING MODERN WEB + AI SYSTEMS
 
 </div>
